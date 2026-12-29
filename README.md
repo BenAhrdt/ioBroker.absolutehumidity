@@ -94,7 +94,7 @@ The adapter was developed in collaboration with Joerg Froehner
 ## License
 MIT License
 
-Copyright (c) 2026 BenAhrdt <github@ben-schmidt.net>
+Copyright (c) 2026-2027 BenAhrdt <github@ben-schmidt.net>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
